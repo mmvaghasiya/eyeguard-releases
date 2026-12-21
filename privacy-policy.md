@@ -1,6 +1,6 @@
 # Eye Safe Kids – Privacy Policy
 
-_Last updated: 13 December 2026_
+_Last updated: 21 December 2026_
 
 Eye Safe Kids ("the app", "we") helps families protect children's eyes and keep private apps private: it darkens the screen when a face is too close, and it can lock apps such as banking, shopping or dating apps so only a parent can open them. This policy explains every kind of information the app handles.
 
@@ -26,6 +26,12 @@ Eye Safe Kids ("the app", "we") helps families protect children's eyes and keep 
 - The app keeps a report on the phone of attempts to open locked apps: the app's name, time, who (if recognised) and the result (blocked, opened with PIN, opened by face, wrong PIN). Parents can clear it at any time. It is never sent anywhere.
 - The PIN is stored only as a one-way hash on the phone.
 
+## 4a. Accessibility service and Content guard (optional)
+- The app's accessibility service ("Eye Safe Kids" in Accessibility settings) keeps protection switched on after the phone is unlocked and, with a parent PIN, closes system screens that could switch Eye Safe Kids off.
+- If a parent switches on the **Content guard**, the service also reads the text shown in video apps (for example YouTube, Instagram, Netflix, Prime Video, JioHotstar): age ratings, video titles, channel names, captions and the app's own warnings. This text is checked on the phone against the age of the child watching (each child's age is set by the parent; who is watching comes from the on-phone face check). A video that is not right for that age is covered, muted and skipped or closed.
+- The app keeps on the phone a list of the last 80 videos it hid or showed (app, title, channel, reason, child's name and age, time) so the parent can review it and correct it. Corrections are remembered on the phone for that channel or title. Parents can clear what was learned at any time.
+- None of this text, and nothing typed on the phone, is sent anywhere. Only anonymous counts (for example "a video was hidden because of an age rating") may be sent with the anonymous counts described in section 7.
+
 ## 5. Notifications and summaries
 - A notification shows while protection runs (required by Android). Other notifications: weekly summary for parents (only when children are added; counts from the phone), apps added to protection, "tap to turn protection back on", and app updates. All are created on the phone from data on the phone.
 
@@ -40,6 +46,7 @@ Eye Safe Kids ("the app", "we") helps families protect children's eyes and keep 
 
 ## 7. Error log and problem reports
 - The app keeps a short error log on the phone (technical messages from crashes or errors, with app version). It contains no photos, faces, names or app-use data.
+- To find and fix problems, the app sends to our server, with the phone's random ID (section 9): counts of setup steps and features used (for example "setup questions answered", "a video was hidden because of an age rating", "pause used"), and the technical error log above. These contain no photos, faces, names, video titles, typed text or lists of apps.
 - If you tap **Report a problem**, your email app opens with your phone model, Android version, the app's permission status and settings, and the recent error log. **Nothing is sent unless you send that email.** We use it only to fix the problem and reply.
 - For the Google Play edition, Google Play may share anonymous crash and "app not responding" reports with us (stack traces, phone model, Android version) under Google's own privacy policy, if you allowed this in your Android settings. We use them only to fix bugs.
 
