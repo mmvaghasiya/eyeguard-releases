@@ -1,6 +1,6 @@
 # Eye Safe Kids – Privacy Policy
 
-_Last updated: 21 December 2026_
+_Last updated: 22 December 2026_
 
 Eye Safe Kids ("the app", "we") helps families protect children's eyes and keep private apps private: it darkens the screen when a face is too close, and it can lock apps such as banking, shopping or dating apps so only a parent can open them. This policy explains every kind of information the app handles.
 
@@ -39,14 +39,16 @@ Eye Safe Kids ("the app", "we") helps families protect children's eyes and keep 
 - **Display over other apps** – to show the warning, the dimmed "move back" countdown and the App Lock screen over other apps.
 - **Audio** – while a warning is shown, playing videos or music are paused (and resumed after) and sound is briefly muted; no audio is recorded.
 - **Run in background / battery** – so protection keeps working when the app is not open.
-- **Proximity and light sensors** – to tell a covered camera from a dark room. Values are used instantly and not stored.
+- **Proximity and light sensors** – to tell a covered camera from a dark room, and (proximity) to notice a face that has come too close for the camera to see whole. Values are used instantly and not stored.
+- **Motion sensor (accelerometer)** – while protection is on and the screen is on, to notice when the phone is moved towards or away from the face and check at once. Values are used instantly and not stored.
+- **Automatic mode** – the app remembers, on the phone only, for each app how often a face came too close, to decide how often to check. Parents can reset this in Settings.
 - **Device admin (optional, direct-download edition)** – lets the app lock the screen and prevents uninstalling without switching it off first.
 - **Text-to-speech** – speaks a voice warning on the phone, if chosen.
 - **Internet** – used only to download app updates (direct-download edition), and, once paid plans start, to confirm a subscription.
 
 ## 7. Error log and problem reports
 - The app keeps a short error log on the phone (technical messages from crashes or errors, with app version). It contains no photos, faces, names or app-use data.
-- To find and fix problems, the app sends to our server, with the phone's random ID (section 9): counts of setup steps and features used (for example "setup questions answered", "a video was hidden because of an age rating", "pause used"), and the technical error log above. These contain no photos, faces, names, video titles, typed text or lists of apps.
+- To find and fix problems, the app sends to our server, with the phone's random ID (section 9): counts of setup steps and features used (for example "setup questions answered", "a video was hidden because of an age rating", "pause used"), daily health counts (for example how fast the phone checks a camera picture, whether a countdown ended with the child moving back), the phone model when checking is very slow, and the technical error log above. These contain no photos, faces, names, video titles, typed text or lists of apps.
 - If you tap **Report a problem**, your email app opens with your phone model, Android version, the app's permission status and settings, and the recent error log. **Nothing is sent unless you send that email.** We use it only to fix the problem and reply.
 - For the Google Play edition, Google Play may share anonymous crash and "app not responding" reports with us (stack traces, phone model, Android version) under Google's own privacy policy, if you allowed this in your Android settings. We use them only to fix bugs.
 
