@@ -1,6 +1,6 @@
 # Eye Safe Kids – Privacy Policy
 
-_Last updated: 22 December 2026_
+_Last updated: 23 December 2026_
 
 Eye Safe Kids ("the app", "we") helps families protect children's eyes and keep private apps private: it darkens the screen when a face is too close, and it can lock apps such as banking, shopping or dating apps so only a parent can open them. This policy explains every kind of information the app handles.
 
@@ -50,13 +50,14 @@ Eye Safe Kids ("the app", "we") helps families protect children's eyes and keep 
 - The app keeps a short error log on the phone (technical messages from crashes or errors, with app version). It contains no photos, faces, names or app-use data.
 - To find and fix problems, the app sends to our server, with the phone's random ID (section 9): counts of setup steps and features used (for example "setup questions answered", "a video was hidden because of an age rating", "pause used"), daily health counts (for example how fast the phone checks a camera picture, whether a countdown ended with the child moving back), the phone model when checking is very slow, and the technical error log above. These contain no photos, faces, names, video titles, typed text or lists of apps.
 - If you tap **Report a problem**, your email app opens with your phone model, Android version, the app's permission status and settings, and the recent error log. **Nothing is sent unless you send that email.** We use it only to fix the problem and reply.
+- The app also keeps a **protection log** on the phone for the last few hours: when protection started and stopped, when the camera was on and which app was on screen at the time, warnings shown, and every few seconds a short note of what the camera saw (number of faces, how clear, how close, light). It contains no pictures, no names and nothing from inside other apps. It is never sent by the app. If you tap **Help → Send a protection report**, the phone's share menu opens with this log, the phone model, the app version, the main settings and permission status, and you choose whether and where to send it.
 - For the Google Play edition, Google Play may share anonymous crash and "app not responding" reports with us (stack traces, phone model, Android version) under Google's own privacy policy, if you allowed this in your Android settings. We use them only to fix bugs.
 
 ## 8. App updates
 The direct-download edition checks our public update file on GitHub every few hours and installs new versions. Only a normal web request is made (which, like any web request, includes your IP address to GitHub); no personal data is sent. The Google Play edition is updated by Google Play.
 
 ## 9. Payments, free trial, referrals and licence
-- During early access the app is free. When paid plans start, every phone first gets a **free trial (currently 30 days)**, once per phone.
+- During early access the app is free. When paid plans start, every phone first gets a **free trial (currently 90 days)**, once per phone.
 - Payments in the Google Play edition are handled by **Google Play Billing**; in the direct-download edition by **Razorpay**. Each handles payment details under its own privacy policy; we never see card or UPI details. We receive the plan, amount, date and the payment reference to add the time to the right phone.
 - The app checks in with our server (Google Firebase, region Mumbai, India) every few hours. It sends: a random ID made by the app, a one-way hash of Android's device ID (so the free trial is once per phone, even after reinstalling), the app version, edition, phone model, Android version and language. The server answers with the plan and trial status. No face data, names, app-use data or reports are sent for this.
 - **Referrals:** your invite code, and which phone used it, are stored to give both of you the free days.
