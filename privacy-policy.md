@@ -1,8 +1,8 @@
-# Eye Safe Kids – Privacy Policy
+# Lovely Eyes – Privacy Policy
 
-_Last updated: 23 December 2026_
+_Last updated: 24 December 2026_
 
-Eye Safe Kids ("the app", "we") helps families protect children's eyes and keep private apps private: it darkens the screen when a face is too close, and it can lock apps such as banking, shopping or dating apps so only a parent can open them. This policy explains every kind of information the app handles.
+Lovely Eyes ("the app", "we") helps families protect children's eyes and keep private apps private: it darkens the screen when a face is too close, and it can lock apps such as banking, shopping or dating apps so only a parent can open them. This policy explains every kind of information the app handles.
 
 **In short:** everything about faces and which apps are used stays **on the phone**. No photos or videos are ever saved or uploaded. Our server only knows an anonymous phone ID, the plan, and – only if you link a child's phone to your own phone – your children's first names and today's minutes, so you can see them. We do not sell or share personal data, and the app has no advertising or analytics.
 
@@ -27,7 +27,7 @@ Eye Safe Kids ("the app", "we") helps families protect children's eyes and keep 
 - The PIN is stored only as a one-way hash on the phone.
 
 ## 4a. Accessibility service and Content guard (optional)
-- The app's accessibility service ("Eye Safe Kids" in Accessibility settings) keeps protection switched on after the phone is unlocked and, with a parent PIN, closes system screens that could switch Eye Safe Kids off.
+- The app's accessibility service ("Lovely Eyes" in Accessibility settings) keeps protection switched on after the phone is unlocked and, with a parent PIN, closes system screens that could switch Lovely Eyes off.
 - If a parent switches on the **Content guard**, the service also reads the text shown in video apps (for example YouTube, Instagram, Netflix, Prime Video, JioHotstar): age ratings, video titles, channel names, captions and the app's own warnings. This text is checked on the phone against the age of the child watching (each child's age is set by the parent; who is watching comes from the on-phone face check). A video that is not right for that age is covered, muted and skipped or closed.
 - The app keeps on the phone a list of the last 80 videos it hid or showed (app, title, channel, reason, child's name and age, time) so the parent can review it and correct it. Corrections are remembered on the phone for that channel or title. Parents can clear what was learned at any time.
 - None of this text, and nothing typed on the phone, is sent anywhere. Only anonymous counts (for example "a video was hidden because of an age rating") may be sent with the anonymous counts described in section 7.
