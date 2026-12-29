@@ -1,10 +1,10 @@
 # Lovely Eyes – Privacy Policy
 
-_Last updated: 24 December 2026_
+_Last updated: 27 December 2026_
 
 Lovely Eyes ("the app", "we") helps families protect children's eyes and keep private apps private: it darkens the screen when a face is too close, and it can lock apps such as banking, shopping or dating apps so only a parent can open them. This policy explains every kind of information the app handles.
 
-**In short:** everything about faces and which apps are used stays **on the phone**. No photos or videos are ever saved or uploaded. Our server only knows an anonymous phone ID, the plan, and – only if you link a child's phone to your own phone – your children's first names and today's minutes, so you can see them. We do not sell or share personal data, and the app has no advertising or analytics.
+**In short:** everything about faces and which apps are used stays **on the phone**. No photos or videos are ever saved or uploaded. Our server only knows an anonymous phone ID, the plan, and – only if you link a child's phone to your own phone – your children's first names, today's minutes and their requests for more time, so you can see and answer them. We do not sell or share personal data, and the app has no advertising or analytics.
 
 ## 1. Camera
 - While protection is on, the app uses the front camera to find faces and measure how far they are from the screen, and (if a parent chooses) to recognise a parent's face to open a locked app.
@@ -49,7 +49,8 @@ Lovely Eyes ("the app", "we") helps families protect children's eyes and keep pr
 ## 7. Error log and problem reports
 - The app keeps a short error log on the phone (technical messages from crashes or errors, with app version). It contains no photos, faces, names or app-use data.
 - To find and fix problems, the app sends to our server, with the phone's random ID (section 9): counts of setup steps and features used (for example "setup questions answered", "a video was hidden because of an age rating", "pause used"), daily health counts (for example how fast the phone checks a camera picture, whether a countdown ended with the child moving back), the phone model when checking is very slow, and the technical error log above. These contain no photos, faces, names, video titles, typed text or lists of apps.
-- If you tap **Report a problem**, your email app opens with your phone model, Android version, the app's permission status and settings, and the recent error log. **Nothing is sent unless you send that email.** We use it only to fix the problem and reply.
+- **Messages with support (in the app):** if you write to us in Help → Messages with support, your text, the phone model, app version, permission status, main settings and the recent error log are sent to our server so we can answer in the app. Nothing is sent unless you press Send. We keep the conversation as long as needed to help you, and delete it on request.
+- If you choose **Send by email instead**, your email app opens with your phone model, Android version, the app's permission status and settings, and the recent error log. **Nothing is sent unless you send that email.** We use it only to fix the problem and reply.
 - The app also keeps a **protection log** on the phone for the last few hours: when protection started and stopped, when the camera was on and which app was on screen at the time, warnings shown, and every few seconds a short note of what the camera saw (number of faces, how clear, how close, light). It contains no pictures, no names and nothing from inside other apps. It is never sent by the app. If you tap **Help → Send a protection report**, the phone's share menu opens with this log, the phone model, the app version, the main settings and permission status, and you choose whether and where to send it.
 - For the Google Play edition, Google Play may share anonymous crash and "app not responding" reports with us (stack traces, phone model, Android version) under Google's own privacy policy, if you allowed this in your Android settings. We use them only to fix bugs.
 
@@ -64,14 +65,16 @@ The direct-download edition checks our public update file on GitHub every few ho
 
 ## 10. Family link (optional)
 - If you link a child's phone to your own phone, the child's phone sends our server, every few minutes while it is in use: the children's first names as entered in the app, their daily limits, minutes used today in kids' apps, the number of too-close warnings today, bedtime settings and whether kids' apps are paused.
-- Your phone reads this to show it to you, and sends back your changes (more time, limits, bedtime, pause). Nothing else is shared: never faces, photos, which apps or videos are used, messages or location.
+- Your phone reads this to show it to you, and sends back your changes (more time, limits, bedtime, pause). Nothing else is shared: never faces, photos, which apps or videos are used, private messages or location.
+- **Requests for more time:** when a child asks for more time, the minutes, the chosen reason or the short text the child writes (up to 140 characters), and the child's first name go to our server so the linked parents (one or two phones) can answer. Requests are removed after about two days.
+- **Instant messages:** linked phones, and phones that wrote to support, get a messaging address from Google Firebase Cloud Messaging so answers arrive at once. The message sent through Google only says that something changed; it contains no names, reasons or minutes.
 - Linking uses a 6-digit code that expires after 30 minutes. Either phone can unlink at any time; the link and the child's state are then removed.
 
 ## 11. Children
-The app is installed and set up by a parent or guardian on the phone a child uses, and the parent gives consent during setup. Children's face codes and app use never leave the phone; only if the parent links the child's phone to their own phone are first names and today's minutes shared with the parent's phone (section 10). The app is not directed at children as users and contains no ads.
+The app is installed and set up by a parent or guardian on the phone a child uses, and the parent gives consent during setup. Children's face codes and app use never leave the phone; only if the parent links the child's phone to their own phone are first names and today's minutes shared with the parent's phone (section 10). The app is not directed at children as users and contains no ads. The only thing a child can send is a request for more time to their own parents (section 10).
 
 ## 12. Sharing and selling
-We do not sell, rent or share personal data with anyone. No advertising or analytics SDKs are used. The only third parties involved are Google Play (store, updates, billing, crash reports), Google Firebase (our server, hosted in India), Razorpay (payments, direct edition) and GitHub (update downloads), each only as described above.
+We do not sell, rent or share personal data with anyone. No advertising or analytics SDKs are used. The only third parties involved are Google Play (store, updates, billing, crash reports), Google Firebase (our server, hosted in India, and instant messages between linked phones), Razorpay (payments, direct edition) and GitHub (update downloads), each only as described above.
 
 ## 13. Keeping and deleting data
 - Server records (phone ID, plan, payments, referral, family link) are kept while the app is used and deleted on request by email; family-link state is removed when the phones are unlinked. Payment records are kept as long as tax law requires.
@@ -81,7 +84,7 @@ We do not sell, rent or share personal data with anyone. No advertising or analy
 ## 14. Your rights (India, EU/UK, USA and elsewhere)
 - **India – Digital Personal Data Protection Act, 2023:** the parent or guardian gives verifiable consent during setup for processing of the child's data on the device and can withdraw it at any time by deleting the data or uninstalling the app.
 - **EU / UK – GDPR:** legal basis is consent (Art. 6(1)(a), Art. 8; for face codes, explicit consent under Art. 9(2)(a)). Processing happens only on the device. You can access, correct and erase the data directly in the app, and complain to your data-protection authority.
-- **USA – COPPA and state privacy laws (e.g. California CCPA/CPRA):** the app is used by parents; we do not collect personal information from children, and we do not sell or share personal information.
+- **USA – COPPA and state privacy laws (e.g. California CCPA/CPRA):** the app is used by parents; we do not collect personal information from children beyond what a parent links to their own phone (section 10), and we do not sell or share personal information.
 - **Other countries:** the same protections apply everywhere the app is offered.
 Because face codes, names, reports and app-use data never reach us, we cannot see, sell or share them.
 
