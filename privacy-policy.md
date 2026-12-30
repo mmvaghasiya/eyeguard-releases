@@ -1,10 +1,10 @@
 # Lovely Eyes – Privacy Policy
 
-_Last updated: 27 December 2026_
+_Last updated: 30 December 2026_
 
 Lovely Eyes ("the app", "we") helps families protect children's eyes and keep private apps private: it darkens the screen when a face is too close, and it can lock apps such as banking, shopping or dating apps so only a parent can open them. This policy explains every kind of information the app handles.
 
-**In short:** everything about faces and which apps are used stays **on the phone**. No photos or videos are ever saved or uploaded. Our server only knows an anonymous phone ID, the plan, and – only if you link a child's phone to your own phone – your children's first names, today's minutes and their requests for more time, so you can see and answer them. We do not sell or share personal data, and the app has no advertising or analytics.
+**In short:** everything about faces and which apps are used stays **on the phone**. No photos or videos are ever saved or uploaded. Our server only knows an anonymous phone ID, the plan, and – only if you link a child's phone to your own phone – your children's first names, today's minutes (in total and for games, videos, social media, and chat and calls) their requests for more time and, only if you switch it on, where their phones are, so you can see and answer them. We do not sell or share personal data, and the app has no advertising or analytics.
 
 ## 1. Camera
 - While protection is on, the app uses the front camera to find faces and measure how far they are from the screen, and (if a parent chooses) to recognise a parent's face to open a locked app.
@@ -44,7 +44,7 @@ Lovely Eyes ("the app", "we") helps families protect children's eyes and keep pr
 - **Automatic mode** – the app remembers, on the phone only, for each app how often a face came too close, to decide how often to check. Parents can reset this in Settings.
 - **Device admin (optional, direct-download edition)** – lets the app lock the screen and prevents uninstalling without switching it off first.
 - **Text-to-speech** – speaks a voice warning on the phone, if chosen.
-- **Internet** – used only to download app updates (direct-download edition), and, once paid plans start, to confirm a subscription.
+- **Internet** – used to download app updates (direct-download edition), to check the free trial or plan (section 9), to send the counts and error log in section 7, for messages with support, and, only if you link phones, for Family link and Family location (sections 10 and 11a).
 
 ## 7. Error log and problem reports
 - The app keeps a short error log on the phone (technical messages from crashes or errors, with app version). It contains no photos, faces, names or app-use data.
@@ -58,14 +58,14 @@ Lovely Eyes ("the app", "we") helps families protect children's eyes and keep pr
 The direct-download edition checks our public update file on GitHub every few hours and installs new versions. Only a normal web request is made (which, like any web request, includes your IP address to GitHub); no personal data is sent. The Google Play edition is updated by Google Play.
 
 ## 9. Payments, free trial, referrals and licence
-- During early access the app is free. When paid plans start, every phone first gets a **free trial (currently 90 days)**, once per phone.
+- Every phone first gets a **free trial (currently 90 days)**, once per phone. After that, a paid plan is needed.
 - Payments in the Google Play edition are handled by **Google Play Billing**; in the direct-download edition by **Razorpay**. Each handles payment details under its own privacy policy; we never see card or UPI details. We receive the plan, amount, date and the payment reference to add the time to the right phone.
 - The app checks in with our server (Google Firebase, region Mumbai, India) every few hours. It sends: a random ID made by the app, a one-way hash of Android's device ID (so the free trial is once per phone, even after reinstalling), the app version, edition, phone model, Android version and language. The server answers with the plan and trial status. No face data, names, app-use data or reports are sent for this.
 - **Referrals:** your invite code, and which phone used it, are stored to give both of you the free days.
 
 ## 10. Family link (optional)
-- If you link a child's phone to your own phone, the child's phone sends our server, every few minutes while it is in use: the children's first names as entered in the app, their daily limits, minutes used today in kids' apps, the number of too-close warnings today, bedtime settings and whether kids' apps are paused.
-- Your phone reads this to show it to you, and sends back your changes (more time, limits, bedtime, pause). Nothing else is shared: never faces, photos, which apps or videos are used, private messages or location.
+- If you link a child's phone to your own phone, the child's phone sends our server, every few minutes while it is in use: the children's first names as entered in the app, their daily limits, minutes used today in kids' apps (in total and for games, videos, social media, and chat and calls, but never which apps), the number of too-close warnings today, bedtime settings and whether kids' apps are paused.
+- Your phone reads this to show it to you, and sends back your changes (more time, limits, bedtime, pause). Nothing else is shared: never faces, photos, which apps or videos are used, or private messages. The phone's location is shared only if a parent switches on Family location (section 11a).
 - **Requests for more time:** when a child asks for more time, the minutes, the chosen reason or the short text the child writes (up to 140 characters), and the child's first name go to our server so the linked parents (one or two phones) can answer. Requests are removed after about two days.
 - **Instant messages:** linked phones, and phones that wrote to support, get a messaging address from Google Firebase Cloud Messaging so answers arrive at once. The message sent through Google only says that something changed; it contains no names, reasons or minutes.
 - Linking uses a 6-digit code that expires after 30 minutes. Either phone can unlink at any time; the link and the child's state are then removed.
@@ -73,11 +73,19 @@ The direct-download edition checks our public update file on GitHub every few ho
 ## 11. Children
 The app is installed and set up by a parent or guardian on the phone a child uses, and the parent gives consent during setup. Children's face codes and app use never leave the phone; only if the parent links the child's phone to their own phone are first names and today's minutes shared with the parent's phone (section 10). The app is not directed at children as users and contains no ads. The only thing a child can send is a request for more time to their own parents (section 10).
 
+## 11a. Family location (only if a parent switches it on)
+- For each linked child's phone a parent can switch on the location. It is off at the start, and the child's phone asks for Android's location permission only after explaining it. Then that phone sends its place to our server **when a family member who may see it asks, also while the app is closed**. If a parent chooses to keep past places, it also sends its place about every 15 minutes.
+- **Who sees it:** the linked parents, and only those children of the same family a parent allows. Past places are shown to parents only. Nobody else sees it; we do not sell it or use it for advertising.
+- **Never hidden:** a note on the child's phone shows that it is on, who can see it, and who looked.
+- **How long:** only the latest place (at most two days old) unless a parent chooses to keep past places for 1, 3, 7 or 30 days. Older places are deleted. Switching the location off, or unlinking the phone, deletes all saved places from our server at once (from the daily backups after 7 days).
+- To show a street name, the viewing phone asks its own address service (on most phones from Google) for the name of that place; "Open in Maps" opens the map app of that phone.
+
 ## 12. Sharing and selling
 We do not sell, rent or share personal data with anyone. No advertising or analytics SDKs are used. The only third parties involved are Google Play (store, updates, billing, crash reports), Google Firebase (our server, hosted in India, and instant messages between linked phones), Razorpay (payments, direct edition) and GitHub (update downloads), each only as described above.
 
 ## 13. Keeping and deleting data
 - Server records (phone ID, plan, payments, referral, family link) are kept while the app is used and deleted on request by email; family-link state is removed when the phones are unlinked. Payment records are kept as long as tax law requires.
+- Our server makes a backup every day so nothing is lost if something breaks. Each backup is deleted after 7 days, so deleted data is gone from the backups a week later.
 - Data on the phone stays until you delete it: delete a person or their face codes in the app, clear the App Lock report, or use **Settings → Delete all data**. Uninstalling the app also deletes everything.
 - Problem-report emails you send us are kept only as long as needed to help you, then deleted on request.
 
